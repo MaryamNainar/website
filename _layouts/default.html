@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | {{ site.title }}</title>
+  <style>
+    body { margin: 0; background: #fdf4f6; color: #3d1f2f; font: 17px/1.7 Arial, sans-serif; }
+    header { background: #f6cfda; border-bottom: 4px solid #a8325e; padding: 40px 20px; text-align: center; }
+    h1, h2 { font-family: Georgia, serif; }
+    header h1 { margin: 8px 0 0; }
+    main { max-width: 760px; margin: 32px auto; padding: 0 20px; }
+    h2 { color: #8c2650; border-bottom: 1px solid #e8a9bc; }
+    a { color: #a8325e; }
+  </style>
+</head>
+<body>
+  <header>
+    <svg width="90" height="70" viewBox="0 0 90 70" fill="none" stroke="#8c2650" stroke-width="3" aria-hidden="true">
+      <path d="M8 4V62H86"/>
+      <path d="M18 52Q50 44 76 12"/>
+      <path d="M18 12Q42 46 76 54"/>
+    </svg>
+    <h1>{{ site.title }}</h1>
+    <p>{{ site.description }}</p>
+  </header>
+  <main>{{ content }}</main>
+</body>
+</html>
