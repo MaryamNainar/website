@@ -4,11 +4,12 @@ title: Home
 ---
 
 
-Welcome to my website.
+
 
 ## Projects
 
 
 ## Contact
 
-Email: you@example.com
+maryam.nainar@gmail.com 
+LinkedIn 
